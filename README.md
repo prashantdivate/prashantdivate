@@ -14,38 +14,42 @@
 
 </div>
 
-## 🤝 How I can help your team
+## How I can help your team
 
 **A new board, a difficult Yocto build, or a release process that needs attention?** I offer hands-on engineering, integration, and technical guidance around the work below.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3>🔌 Board bring-up &amp; BSP</h3>
+<td width="33%" valign="top">
+<p><img src="assets/service-board-bsp.svg" alt="Board bring-up and BSP icon" width="240"></p>
+<h3>Board bring-up &amp; BSP</h3>
 <p>Support new-chip evaluation, board bring-up, kernel and bootloader integration, BSP updates, and source-level debugging.</p>
 </td>
-<td width="50%" valign="top">
-<h3>🧩 Yocto platforms &amp; SDKs</h3>
+<td width="33%" valign="top">
+<p><img src="assets/service-yocto-sdk.svg" alt="Yocto platforms and SDKs icon" width="240"></p>
+<h3>Yocto platforms &amp; SDKs</h3>
 <p>Build and maintain custom distributions, product layers, BitBake recipes, multi-architecture images, and SDK/toolchain workflows.</p>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>⚙️ Software integration</h3>
+<td width="33%" valign="top">
+<p><img src="assets/service-software-integration.svg" alt="Embedded software integration icon" width="240"></p>
+<h3>Software integration</h3>
 <p>Integrate applications and open-source components, cross-compile dependencies, and configure Linux services and process management.</p>
 </td>
-<td width="50%" valign="top">
-<h3>🚀 CI/CD &amp; automated testing</h3>
-<p>Set up build pipelines, repeatable validation, and release automation so your team has clearer evidence for each delivery.</p>
-</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3>🔄 OTA &amp; field readiness</h3>
+<td width="33%" valign="top">
+<p><img src="assets/service-ci-testing.svg" alt="CI pipelines and automated testing icon" width="240"></p>
+<h3>CI/CD &amp; automated testing</h3>
+<p>Set up build pipelines, repeatable validation, and release automation so your team has clearer evidence for each delivery.</p>
+</td>
+<td width="33%" valign="top">
+<p><img src="assets/service-ota-field.svg" alt="OTA updates and device recovery icon" width="240"></p>
+<h3>OTA &amp; field readiness</h3>
 <p>Help plan and integrate update workflows, recovery paths, and Linux platforms for connected products operating in the field.</p>
 </td>
-<td width="50%" valign="top">
-<h3>🧠 Reviews &amp; technical guidance</h3>
+<td width="33%" valign="top">
+<p><img src="assets/service-platform-review.svg" alt="Platform review and debugging icon" width="240"></p>
+<h3>Reviews &amp; technical guidance</h3>
 <p>Review existing Yocto systems, work through distro and integration choices, and support platform-specific training and troubleshooting.</p>
 </td>
 </tr>
@@ -53,7 +57,7 @@
 
 **[See the full services page](https://prashantdivate.github.io/services/)** · **[Discuss your project](mailto:diwateprashant44@gmail.com?subject=Embedded%20Linux%20project%20inquiry)**
 
-## 🌐 Featured: try Soul Room with your Linux devices
+## Featured: try Soul Room with your Linux devices
 
 **Building or operating a fleet of Linux devices? Start by evaluating Soul Room in your lab.**
 
@@ -69,20 +73,20 @@ Soul Room brings a Linux agent, control plane, and operations console together f
 
 Try it with a real device, share what you learn in an issue, and star the repository if it is useful. Need help with your product's Linux platform or integration work? [Discuss your project with me](mailto:diwateprashant44@gmail.com?subject=Embedded%20Linux%20project%20inquiry).
 
-## 🛠️ More tools I build and share
+## More tools I build and share
 
 Explore the source and documentation to see how I approach Linux tooling, learning, and device operations.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🧭 Yocto Atlas</h3>
+<h3>Yocto Atlas</h3>
 <p>Learn Linux and Yocto through guided lessons, hands-on labs, interactive diagrams, and an architecture playground.</p>
 <p><code>Learning</code> <code>Yocto</code> <code>System design</code></p>
 <p><a href="https://prashantdivate.github.io/yocto-atlas/">Try it in your browser</a> · <a href="https://github.com/prashantdivate/yocto-atlas">Source code</a></p>
 </td>
 <td width="50%" valign="top">
-<h3>🔍 Yocto-Lens</h3>
+<h3>Yocto-Lens</h3>
 <p>A terminal UI and CLI for BitBake metadata analysis, style checks, layer validation, and patch auditing.</p>
 <p><code>Go</code> <code>BitBake</code> <code>Static analysis</code></p>
 <p><a href="https://github.com/prashantdivate/yocto-lens/releases">Get a release</a> · <a href="https://github.com/prashantdivate/yocto-lens">Source code</a></p>
@@ -90,7 +94,7 @@ Explore the source and documentation to see how I approach Linux tooling, learni
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<h3>🛡️ VulnTrack</h3>
+<h3>VulnTrack</h3>
 <p>A browser-based dashboard for exploring Yocto CVE and vulnerability reports.</p>
 <p><code>Security</code> <code>CVE</code> <code>Yocto</code></p>
 <p><a href="https://github.com/prashantdivate/VulnTrack">Explore the project</a></p>
@@ -98,7 +102,7 @@ Explore the source and documentation to see how I approach Linux tooling, learni
 </tr>
 </table>
 
-## ⚙️ My workbench
+## My workbench
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=linux,go,py,bash,docker,git,github,aws,azure&amp;perline=9" alt="Linux, Go, Python, Bash, Docker, Git, GitHub, AWS, and Azure">
